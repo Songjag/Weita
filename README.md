@@ -51,8 +51,8 @@ The site is deployed to GitHub Pages via the workflow in `.github/workflows/depl
 ## Contact
 
 - GitHub: [@Songjag](https://github.com/Songjag)
-- Email: songjag@weita.org
-- Telegram: [@Songjag](https://t.me/Songjag)
+- Email: contact@weita.org
+- Discord: [@Songjag](https://discord.com/users/1002018505601863730)
 
 ---
 
